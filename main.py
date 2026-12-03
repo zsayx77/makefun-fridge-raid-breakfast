@@ -9,13 +9,13 @@ YOU NEED
 2 eggs ($0.70) - 1 slice bread ($0.25) - 40 g grated cheddar ($0.50) - a handful frozen spinach ($0.30) - 1 tbsp butter ($0.15) - 2 tbsp Greek yogurt ($0.35) - salt, pepper, chilli flakes ($0.10)
 
 METHOD
-1. Melt the butter in a pan over medium heat and toast the bread in it, then set the toast aside.
+1. Melt the butter in a pan over medium heat and toast the bread in it until golden, then set the toast aside.
 2. Tip in the frozen spinach and cook 2 minutes until wilted and the water has gone.
-3. Beat the eggs with a pinch of salt, pour into the pan and stir slowly for 2 minutes until just set and creamy.
+3. Beat the eggs with a pinch of salt, pour into the pan and stir slowly for 2 minutes until just set and creamy - take it off the heat while it still looks a little wet.
 4. Fold in the cheddar and stir until melted and gooey.
 5. Pile the scramble onto the toast, dollop with Greek yogurt, and finish with black pepper and chilli flakes.
 
-About 30 g protein per serving. Cheap, fast, filling - and only one pan to wash."""
+Creamy eggs, salty melted cheddar, a little heat from the chilli - about 30 g protein per serving. Cheap, fast, filling, and only one pan to wash."""
 
 def main():
     os.makedirs("/output", exist_ok=True)
